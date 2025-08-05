@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1049993043716",
+    "project_id": "face-recogonition-3e591",
+    "storage_bucket": "face-recogonition-3e591.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049993043716:android:d5b4056b1de9f87c8afa51",
+        "android_client_info": {
+          "package_name": "com.example.face_regoconition_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6lOIPjR1aai3DpmiTbNAN64O148Nj9Oo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
